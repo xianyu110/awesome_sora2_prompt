@@ -2,6 +2,8 @@
 
 > 精选的 OpenAI Sora 和 Sora 2 视频生成模型高质量提示词集合，包含深度分析和提示词工程实战指南。
 
+> 视觉预研参考：[GPT Image 2](https://gptimage2.asia/) 可用于生成/编辑 Sora 分镜关键帧、角色设定图、封面和营销视觉素材。
+
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
